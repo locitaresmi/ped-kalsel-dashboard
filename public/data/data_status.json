@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-30T01:24:05+00:00",
+  "checked_at": "2026-12-31T01:04:32+00:00",
   "sources": {
     "apbd": {
       "status": "ok",
       "rows": 98,
-      "last_ok": "2026-12-30T00:59:22+00:00",
+      "last_ok": "2026-12-31T00:42:46+00:00",
       "reason": null
     },
     "bpr_bprs": {
@@ -52,7 +52,7 @@
     "komoditas_provinsi": {
       "status": "ok",
       "rows": 1,
-      "last_ok": "2026-12-30T01:20:43+00:00",
+      "last_ok": "2026-12-31T01:01:10+00:00",
       "reason": null
     },
     "kredit_bu": {
